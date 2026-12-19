@@ -1,0 +1,2 @@
+export const metadata={title:"Zolo Tours and Travels",description:"Explore India and plan your next journey"};
+export default function Layout({children}:{children:React.ReactNode}){return <html lang="en"><body style={{margin:0}}>{children}</body></html>}
